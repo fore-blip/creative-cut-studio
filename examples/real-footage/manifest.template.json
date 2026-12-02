@@ -1,0 +1,141 @@
+{
+  "producer": "Creative Cut Studio / 原创程序动画",
+  "name": "实拍支架收纳活动（待运营填写）",
+  "brief": {
+    "title": "用完，支架怎么收？",
+    "brand": "",
+    "audience": "每天通勤、会把电脑和支架一起装包的办公人群",
+    "sku": "",
+    "allowed_facts": [
+      "question",
+      "fold",
+      "bag",
+      "end"
+    ],
+    "valid_from": "",
+    "valid_to": "",
+    "variable": "只替换前 3 秒的画面。A 为桌面收支架全景，B 为折合动作特写。"
+  },
+  "product": {
+    "name": "",
+    "sku": "",
+    "source": "",
+    "facts": {
+      "question": "用完，支架怎么收？",
+      "fold": "沿转轴折合支架",
+      "bag": "折好，放进通勤包",
+      "end": ""
+    }
+  },
+  "subtitles": {
+    "open": {
+      "text": "用完，支架怎么收？",
+      "fact_id": "question"
+    },
+    "fold": {
+      "text": "沿转轴折合支架",
+      "fact_id": "fold"
+    },
+    "bag": {
+      "text": "折好，放进通勤包",
+      "fact_id": "bag"
+    },
+    "end": {
+      "text": "",
+      "fact_id": "end"
+    }
+  },
+  "audio": {
+    "file": "assets/real-footage/score.wav",
+    "rights_evidence": "",
+    "uses": [],
+    "valid_from": "",
+    "valid_to": ""
+  },
+  "assets": [
+    {
+      "id": "STD-WIDE",
+      "file": "assets/real-footage/STD-WIDE.mp4",
+      "sku": "",
+      "sku_evidence": "",
+      "uses": [],
+      "rights_evidence": "",
+      "valid_from": "",
+      "valid_to": "",
+      "shots": [
+        {
+          "kind": "open-wide",
+          "start": 0,
+          "end": 0,
+          "action": "",
+          "roi": [],
+          "crop": null
+        },
+        {
+          "kind": "fold",
+          "start": 0,
+          "end": 0,
+          "action": "",
+          "roi": []
+        }
+      ]
+    },
+    {
+      "id": "STD-BAG",
+      "file": "assets/real-footage/STD-BAG.mp4",
+      "sku": "",
+      "sku_evidence": "",
+      "uses": [],
+      "rights_evidence": "",
+      "valid_from": "",
+      "valid_to": "",
+      "shots": [
+        {
+          "kind": "bag",
+          "start": 0,
+          "end": 0,
+          "action": "",
+          "roi": []
+        }
+      ]
+    },
+    {
+      "id": "STD-END",
+      "file": "assets/real-footage/STD-END.mp4",
+      "sku": "",
+      "sku_evidence": "",
+      "uses": [],
+      "rights_evidence": "",
+      "valid_from": "",
+      "valid_to": "",
+      "shots": [
+        {
+          "kind": "end",
+          "start": 0,
+          "end": 0,
+          "action": "",
+          "roi": []
+        }
+      ]
+    },
+    {
+      "id": "PRO-MACRO",
+      "file": "assets/real-footage/PRO-MACRO.mp4",
+      "sku": "",
+      "sku_evidence": "",
+      "uses": [],
+      "rights_evidence": "",
+      "valid_from": "",
+      "valid_to": "",
+      "shots": [
+        {
+          "kind": "open-macro",
+          "start": 0,
+          "end": 0,
+          "action": "",
+          "roi": []
+        }
+      ]
+    }
+  ]
+}

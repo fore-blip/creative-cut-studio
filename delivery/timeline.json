@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "frames": 450
+  },
+  "variants": {
+    "A": [
+      {
+        "asset_id": "STD-WIDE",
+        "source_in": 30,
+        "source_out": 120,
+        "crop": null,
+        "evidence": "从桌面收起支架，标准款转轴折合全程可见",
+        "source_roi": [
+          685,
+          1370,
+          220,
+          210
+        ],
+        "shot_kind": "open-wide",
+        "sku_evidence": "原创测试卡制作记录 S01-W，记录对应标准款 QS-S01。",
+        "rights_evidence": "本项目原创程序动画；作者授权本地剪辑、裁切、分发，见项目授权。",
+        "id": "open-A",
+        "start": 0,
+        "end": 90
+      },
+      {
+        "asset_id": "STD-WIDE",
+        "source_in": 120,
+        "source_out": 240,
+        "crop": null,
+        "evidence": "标准款沿转轴折合",
+        "source_roi": [
+          645,
+          1395,
+          330,
+          225
+        ],
+        "shot_kind": "fold",
+        "sku_evidence": "原创测试卡制作记录 S01-W，记录对应标准款 QS-S01。",
+        "rights_evidence": "本项目原创程序动画；作者授权本地剪辑、裁切、分发，见项目授权。",
+        "id": "fold",
+        "start": 90,
+        "end": 210
+      },
+      {
+        "asset_id": "STD-BAG",
+        "source_in": 0,
+        "source_out": 150,
+        "crop": null,
+        "evidence": "折好的支架放入通勤包",
+        "source_roi": [
+          370,
+          650,
+          330,
+          440
+        ],
+        "shot_kind": "bag",
+        "sku_evidence": "原创测试卡制作记录 S01-B，标准款收纳动作。",
+        "rights_evidence": "本项目原创程序动画；作者授权本地剪辑与分发。",
+        "id": "bag",
+        "start": 210,
+        "end": 360
+      },
+      {
+        "asset_id": "STD-END",
+        "source_in": 0,
+        "source_out": 90,
+        "crop": null,
+        "evidence": "收纳后的标准款商品收尾",
+        "source_roi": [
+          340,
+          700,
+          380,
+          370
+        ],
+        "shot_kind": "end",
+        "sku_evidence": "原创测试卡制作记录 S01-E，标准款收尾。",
+        "rights_evidence": "本项目原创程序动画；作者授权本地剪辑与分发。",
+        "id": "end",
+        "start": 360,
+        "end": 450
+      }
+    ],
+    "B": [
+      {
+        "asset_id": "STD-WIDE",
+        "source_in": 30,
+        "source_out": 120,
+        "crop": [
+          270,
+          480,
+          1080,
+          1920
+        ],
+        "evidence": "从桌面收起支架，标准款转轴折合全程可见",
+        "source_roi": [
+          685,
+          1370,
+          220,
+          210
+        ],
+        "shot_kind": "open-wide",
+        "sku_evidence": "原创测试卡制作记录 S01-W，记录对应标准款 QS-S01。",
+        "rights_evidence": "本项目原创程序动画；作者授权本地剪辑、裁切、分发，见项目授权。",
+        "id": "open-B",
+        "start": 0,
+        "end": 90
+      },
+      {
+        "asset_id": "STD-WIDE",
+        "source_in": 120,
+        "source_out": 240,
+        "crop": null,
+        "evidence": "标准款沿转轴折合",
+        "source_roi": [
+          645,
+          1395,
+          330,
+          225
+        ],
+        "shot_kind": "fold",
+        "sku_evidence": "原创测试卡制作记录 S01-W，记录对应标准款 QS-S01。",
+        "rights_evidence": "本项目原创程序动画；作者授权本地剪辑、裁切、分发，见项目授权。",
+        "id": "fold",
+        "start": 90,
+        "end": 210
+      },
+      {
+        "asset_id": "STD-BAG",
+        "source_in": 0,
+        "source_out": 150,
+        "crop": null,
+        "evidence": "折好的支架放入通勤包",
+        "source_roi": [
+          370,
+          650,
+          330,
+          440
+        ],
+        "shot_kind": "bag",
+        "sku_evidence": "原创测试卡制作记录 S01-B，标准款收纳动作。",
+        "rights_evidence": "本项目原创程序动画；作者授权本地剪辑与分发。",
+        "id": "bag",
+        "start": 210,
+        "end": 360
+      },
+      {
+        "asset_id": "STD-END",
+        "source_in": 0,
+        "source_out": 90,
+        "crop": null,
+        "evidence": "收纳后的标准款商品收尾",
+        "source_roi": [
+          340,
+          700,
+          380,
+          370
+        ],
+        "shot_kind": "end",
+        "sku_evidence": "原创测试卡制作记录 S01-E，标准款收尾。",
+        "rights_evidence": "本项目原创程序动画；作者授权本地剪辑与分发。",
+        "id": "end",
+        "start": 360,
+        "end": 450
+      }
+    ]
+  },
+  "subtitles": [
+    {
+      "text": "用完，支架怎么收？",
+      "fact_id": "question",
+      "id": "sub-open",
+      "start": 0,
+      "end": 90,
+      "box": [
+        170,
+        1500,
+        740,
+        145
+      ]
+    },
+    {
+      "text": "沿转轴折合支架",
+      "fact_id": "fold",
+      "id": "sub-fold",
+      "start": 90,
+      "end": 210,
+      "box": [
+        225,
+        1510,
+        630,
+        145
+      ]
+    },
+    {
+      "text": "折好，放进通勤包",
+      "fact_id": "bag",
+      "id": "sub-bag",
+      "start": 210,
+      "end": 360,
+      "box": [
+        170,
+        1500,
+        740,
+        145
+      ]
+    },
+    {
+      "text": "栖序 · 标准款折叠电脑支架",
+      "fact_id": "end",
+      "id": "sub-end",
+      "start": 360,
+      "end": 450,
+      "box": [
+        170,
+        1500,
+        740,
+        145
+      ]
+    }
+  ],
+  "audio": {
+    "file": "assets/score.wav",
+    "rights_evidence": "项目原创合成音轨，见 LICENSE 和 assets/README.md",
+    "uses": [
+      "edit",
+      "export"
+    ],
+    "valid_from": "2024-01-01",
+    "valid_to": "2099-12-31",
+    "sha256": "5f1baecb89205fa5edef96d07b1e087e3f99946a8b7c554952dbf40be55b4de5"
+  },
+  "locks": [],
+  "shared_ranges": [
+    {
+      "track": "video",
+      "start": 90,
+      "end": 450
+    },
+    {
+      "track": "subtitles",
+      "start": 0,
+      "end": 450
+    },
+    {
+      "track": "audio",
+      "start": 0,
+      "end": 450
+    }
+  ]
+}

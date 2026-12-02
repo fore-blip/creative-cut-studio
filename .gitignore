@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+.env
+runs/
+uploads/
+cache/
+*.sqlite3-wal
+*.sqlite3-shm

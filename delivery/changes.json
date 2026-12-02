@@ -1,0 +1,44 @@
+{
+  "revision": 2,
+  "parent": 1,
+  "interval_units": "frames [start,end) @30fps",
+  "changes": [
+    {
+      "track": "subtitle",
+      "id": "sub-fold",
+      "versions": [
+        "A",
+        "B"
+      ],
+      "start": 90,
+      "end": 210,
+      "before": {
+        "text": "沿转轴折合支架",
+        "fact_id": "fold",
+        "id": "sub-fold",
+        "start": 90,
+        "end": 210,
+        "box": [
+          225,
+          925,
+          630,
+          145
+        ]
+      },
+      "after": {
+        "text": "沿转轴折合支架",
+        "fact_id": "fold",
+        "id": "sub-fold",
+        "start": 90,
+        "end": 210,
+        "box": [
+          225,
+          1510,
+          630,
+          145
+        ]
+      },
+      "detail": "同步更新 A/B 共用字幕"
+    }
+  ]
+}

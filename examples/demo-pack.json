@@ -1,0 +1,33 @@
+{
+  "producer": "Creative Cut Studio / 原创程序动画",
+  "name": "折叠支架 · 开场画面实验",
+  "brief": {
+    "title": "用完，支架怎么收？",
+    "brand": "栖序 QIXU",
+    "audience": "每天通勤、会把电脑和支架一起装包的办公人群",
+    "sku": "QS-S01",
+    "allowed_facts": ["question", "fold", "bag", "end"],
+    "valid_from": "2024-01-01", "valid_to": "2099-12-31",
+    "variable": "只替换前 3 秒的画面。A 为桌面收支架全景，B 为折合动作特写。"
+  },
+  "product": {
+    "name": "折叠电脑支架 · 标准款", "sku": "QS-S01", "source": "模拟品牌商品卡 QX-CARD-S01",
+    "facts": {"question": "用完，支架怎么收？", "fold": "沿转轴折合支架", "bag": "折好，放进通勤包", "end": "栖序 · 标准款折叠电脑支架"}
+  },
+  "subtitles": {
+    "open": {"text":"用完，支架怎么收？","fact_id":"question"},
+    "fold": {"text":"沿转轴折合支架","fact_id":"fold"},
+    "bag": {"text":"折好，放进通勤包","fact_id":"bag"},
+    "end": {"text":"栖序 · 标准款折叠电脑支架","fact_id":"end"}
+  },
+  "audio": {"file":"assets/score.wav","rights_evidence":"项目原创合成音轨，见 LICENSE 和 assets/README.md","uses":["edit","export"],"valid_from":"2024-01-01","valid_to":"2099-12-31"},
+  "assets": [
+    {"id":"STD-WIDE","file":"assets/STD-WIDE.mp4","sku":"QS-S01","sku_evidence":"原创测试卡制作记录 S01-W，记录对应标准款 QS-S01。","uses":["edit","export","crop"],"rights_evidence":"本项目原创程序动画；作者授权本地剪辑、裁切、分发，见项目授权。","valid_from":"2024-01-01","valid_to":"2099-12-31","shots":[
+      {"kind":"open-wide","start":30,"end":120,"action":"从桌面收起支架，标准款转轴折合全程可见","roi":[685,1370,220,210],"crop":[270,480,1080,1920]},
+      {"kind":"fold","start":120,"end":240,"action":"标准款沿转轴折合","roi":[645,1395,330,225]}
+    ]},
+    {"id":"STD-BAG","file":"assets/STD-BAG.mp4","sku":"QS-S01","sku_evidence":"原创测试卡制作记录 S01-B，标准款收纳动作。","uses":["edit","export"],"rights_evidence":"本项目原创程序动画；作者授权本地剪辑与分发。","valid_from":"2024-01-01","valid_to":"2099-12-31","shots":[{"kind":"bag","start":0,"end":150,"action":"折好的支架放入通勤包","roi":[370,650,330,440]}]},
+    {"id":"STD-END","file":"assets/STD-END.mp4","sku":"QS-S01","sku_evidence":"原创测试卡制作记录 S01-E，标准款收尾。","uses":["edit","export"],"rights_evidence":"本项目原创程序动画；作者授权本地剪辑与分发。","valid_from":"2024-01-01","valid_to":"2099-12-31","shots":[{"kind":"end","start":0,"end":90,"action":"收纳后的标准款商品收尾","roi":[340,700,380,370]}]},
+    {"id":"PRO-MACRO","file":"assets/PRO-MACRO.mp4","sku":"QS-P01","sku_evidence":"原创测试卡制作记录 P01-M，登记为 Pro 款 QS-P01；不可代替标准款。","uses":["edit","export","crop"],"rights_evidence":"本项目原创程序动画；作者授权剪辑与分发，型号按商品卡分别使用。","valid_from":"2024-01-01","valid_to":"2099-12-31","shots":[{"kind":"open-macro","start":0,"end":90,"action":"折叠特写，来自 Pro 款","roi":[395,840,290,230]}]}
+  ]
+}

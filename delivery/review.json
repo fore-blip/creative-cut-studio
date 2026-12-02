@@ -1,0 +1,459 @@
+{
+  "passed": true,
+  "metrics": {
+    "passed": true,
+    "streams": {
+      "A": {
+        "width": 1080,
+        "height": 1920,
+        "frames": 450,
+        "fps": 30.0,
+        "duration": 15.0,
+        "audio": true
+      },
+      "B": {
+        "width": 1080,
+        "height": 1920,
+        "frames": 450,
+        "fps": 30.0,
+        "duration": 15.0,
+        "audio": true
+      },
+      "body": {
+        "width": 1080,
+        "height": 1920,
+        "frames": 360,
+        "fps": 30.0,
+        "duration": 12.0,
+        "audio": false
+      }
+    },
+    "format_ok": true,
+    "duration_ok": true,
+    "body_frames": 360,
+    "body_identical": true,
+    "changed_opening_frames": 90,
+    "first_different_body_frame": null,
+    "body_framehash_manifest_sha256": "cac17490e242a4487c21acfdbb9e76d1cfe28da4da81bc0f9109f54bc0ebf126",
+    "audio_identical": true,
+    "decoded_pcm_sha256": {
+      "A": "d7f3e30ef14b72e32ff88ab017af0cd2ae4bca84b091c3e262cbdbbd3143bd38",
+      "B": "d7f3e30ef14b72e32ff88ab017af0cd2ae4bca84b091c3e262cbdbbd3143bd38"
+    }
+  },
+  "observations": [
+    {
+      "version": "A",
+      "start": 0,
+      "end": 90,
+      "frame": 45,
+      "asset_id": "STD-WIDE",
+      "sku": "QS-S01",
+      "sku_evidence": "原创测试卡制作记录 S01-W，记录对应标准款 QS-S01。",
+      "action": "从桌面收起支架，标准款转轴折合全程可见",
+      "source_frame": 75,
+      "source_roi": [
+        685,
+        1370,
+        220,
+        210
+      ],
+      "source_image": "evidence/A-0-source.jpg",
+      "image": "evidence/A-0.jpg",
+      "crop": "evidence/A-0-roi.jpg",
+      "subtitle": "用完，支架怎么收？",
+      "fact_id": "question",
+      "roi_rgb_mae": 4.65,
+      "crop_measurement": {
+        "frame": 45,
+        "roi": [
+          457,
+          913,
+          147,
+          140
+        ],
+        "caption_fraction": 0.0,
+        "caption_detected": false,
+        "evidence": "evidence/A-0-roi.jpg",
+        "method": "decoded-crop-caption-accent"
+      },
+      "declared_box_overlap": false,
+      "pixel_match": {
+        "output_frame": 45,
+        "source_frame": 75,
+        "reference_mae_255": 0.13,
+        "action_region_mae_255": 0.404,
+        "matched": true,
+        "method": "decoded-source/output area-resample 180x320, subtitle masked"
+      }
+    },
+    {
+      "version": "A",
+      "start": 90,
+      "end": 210,
+      "frame": 150,
+      "asset_id": "STD-WIDE",
+      "sku": "QS-S01",
+      "sku_evidence": "原创测试卡制作记录 S01-W，记录对应标准款 QS-S01。",
+      "action": "标准款沿转轴折合",
+      "source_frame": 180,
+      "source_roi": [
+        645,
+        1395,
+        330,
+        225
+      ],
+      "source_image": "evidence/A-90-source.jpg",
+      "image": "evidence/A-90.jpg",
+      "crop": "evidence/A-90-roi.jpg",
+      "subtitle": "沿转轴折合支架",
+      "fact_id": "fold",
+      "roi_rgb_mae": 2.56,
+      "crop_measurement": {
+        "frame": 150,
+        "roi": [
+          430,
+          930,
+          220,
+          150
+        ],
+        "caption_fraction": 0.0,
+        "caption_detected": false,
+        "evidence": "evidence/A-90-roi.jpg",
+        "method": "decoded-crop-caption-accent"
+      },
+      "declared_box_overlap": false,
+      "pixel_match": {
+        "output_frame": 150,
+        "source_frame": 180,
+        "reference_mae_255": 0.126,
+        "action_region_mae_255": 0.334,
+        "matched": true,
+        "method": "decoded-source/output area-resample 180x320, subtitle masked"
+      }
+    },
+    {
+      "version": "A",
+      "start": 210,
+      "end": 360,
+      "frame": 285,
+      "asset_id": "STD-BAG",
+      "sku": "QS-S01",
+      "sku_evidence": "原创测试卡制作记录 S01-B，标准款收纳动作。",
+      "action": "折好的支架放入通勤包",
+      "source_frame": 75,
+      "source_roi": [
+        370,
+        650,
+        330,
+        440
+      ],
+      "source_image": "evidence/A-210-source.jpg",
+      "image": "evidence/A-210.jpg",
+      "crop": "evidence/A-210-roi.jpg",
+      "subtitle": "折好，放进通勤包",
+      "fact_id": "bag",
+      "roi_rgb_mae": 0.2,
+      "crop_measurement": {
+        "frame": 285,
+        "roi": [
+          370,
+          650,
+          330,
+          440
+        ],
+        "caption_fraction": 0.0,
+        "caption_detected": false,
+        "evidence": "evidence/A-210-roi.jpg",
+        "method": "decoded-crop-caption-accent"
+      },
+      "declared_box_overlap": false,
+      "pixel_match": {
+        "output_frame": 285,
+        "source_frame": 75,
+        "reference_mae_255": 0.046,
+        "action_region_mae_255": 0.207,
+        "matched": true,
+        "method": "decoded-source/output area-resample 180x320, subtitle masked"
+      }
+    },
+    {
+      "version": "A",
+      "start": 360,
+      "end": 450,
+      "frame": 405,
+      "asset_id": "STD-END",
+      "sku": "QS-S01",
+      "sku_evidence": "原创测试卡制作记录 S01-E，标准款收尾。",
+      "action": "收纳后的标准款商品收尾",
+      "source_frame": 45,
+      "source_roi": [
+        340,
+        700,
+        380,
+        370
+      ],
+      "source_image": "evidence/A-360-source.jpg",
+      "image": "evidence/A-360.jpg",
+      "crop": "evidence/A-360-roi.jpg",
+      "subtitle": "栖序 · 标准款折叠电脑支架",
+      "fact_id": "end",
+      "roi_rgb_mae": 0.28,
+      "crop_measurement": {
+        "frame": 405,
+        "roi": [
+          340,
+          700,
+          380,
+          370
+        ],
+        "caption_fraction": 0.0,
+        "caption_detected": false,
+        "evidence": "evidence/A-360-roi.jpg",
+        "method": "decoded-crop-caption-accent"
+      },
+      "declared_box_overlap": false,
+      "pixel_match": {
+        "output_frame": 405,
+        "source_frame": 45,
+        "reference_mae_255": 0.04,
+        "action_region_mae_255": 0.11,
+        "matched": true,
+        "method": "decoded-source/output area-resample 180x320, subtitle masked"
+      }
+    },
+    {
+      "version": "B",
+      "start": 0,
+      "end": 90,
+      "frame": 45,
+      "asset_id": "STD-WIDE",
+      "sku": "QS-S01",
+      "sku_evidence": "原创测试卡制作记录 S01-W，记录对应标准款 QS-S01。",
+      "action": "从桌面收起支架，标准款转轴折合全程可见",
+      "source_frame": 75,
+      "source_roi": [
+        685,
+        1370,
+        220,
+        210
+      ],
+      "source_image": "evidence/B-0-source.jpg",
+      "image": "evidence/B-0.jpg",
+      "crop": "evidence/B-0-roi.jpg",
+      "subtitle": "用完，支架怎么收？",
+      "fact_id": "question",
+      "roi_rgb_mae": 0.33,
+      "crop_measurement": {
+        "frame": 45,
+        "roi": [
+          415,
+          890,
+          220,
+          210
+        ],
+        "caption_fraction": 0.0,
+        "caption_detected": false,
+        "evidence": "evidence/B-0-roi.jpg",
+        "method": "decoded-crop-caption-accent"
+      },
+      "declared_box_overlap": false,
+      "pixel_match": {
+        "output_frame": 45,
+        "source_frame": 75,
+        "reference_mae_255": 0.112,
+        "action_region_mae_255": 0.266,
+        "matched": true,
+        "method": "decoded-source/output area-resample 180x320, subtitle masked"
+      }
+    },
+    {
+      "version": "B",
+      "start": 90,
+      "end": 210,
+      "frame": 150,
+      "asset_id": "STD-WIDE",
+      "sku": "QS-S01",
+      "sku_evidence": "原创测试卡制作记录 S01-W，记录对应标准款 QS-S01。",
+      "action": "标准款沿转轴折合",
+      "source_frame": 180,
+      "source_roi": [
+        645,
+        1395,
+        330,
+        225
+      ],
+      "source_image": "evidence/B-90-source.jpg",
+      "image": "evidence/B-90.jpg",
+      "crop": "evidence/B-90-roi.jpg",
+      "subtitle": "沿转轴折合支架",
+      "fact_id": "fold",
+      "roi_rgb_mae": 2.56,
+      "crop_measurement": {
+        "frame": 150,
+        "roi": [
+          430,
+          930,
+          220,
+          150
+        ],
+        "caption_fraction": 0.0,
+        "caption_detected": false,
+        "evidence": "evidence/B-90-roi.jpg",
+        "method": "decoded-crop-caption-accent"
+      },
+      "declared_box_overlap": false,
+      "pixel_match": {
+        "output_frame": 150,
+        "source_frame": 180,
+        "reference_mae_255": 0.126,
+        "action_region_mae_255": 0.334,
+        "matched": true,
+        "method": "decoded-source/output area-resample 180x320, subtitle masked"
+      }
+    },
+    {
+      "version": "B",
+      "start": 210,
+      "end": 360,
+      "frame": 285,
+      "asset_id": "STD-BAG",
+      "sku": "QS-S01",
+      "sku_evidence": "原创测试卡制作记录 S01-B，标准款收纳动作。",
+      "action": "折好的支架放入通勤包",
+      "source_frame": 75,
+      "source_roi": [
+        370,
+        650,
+        330,
+        440
+      ],
+      "source_image": "evidence/B-210-source.jpg",
+      "image": "evidence/B-210.jpg",
+      "crop": "evidence/B-210-roi.jpg",
+      "subtitle": "折好，放进通勤包",
+      "fact_id": "bag",
+      "roi_rgb_mae": 0.2,
+      "crop_measurement": {
+        "frame": 285,
+        "roi": [
+          370,
+          650,
+          330,
+          440
+        ],
+        "caption_fraction": 0.0,
+        "caption_detected": false,
+        "evidence": "evidence/B-210-roi.jpg",
+        "method": "decoded-crop-caption-accent"
+      },
+      "declared_box_overlap": false,
+      "pixel_match": {
+        "output_frame": 285,
+        "source_frame": 75,
+        "reference_mae_255": 0.046,
+        "action_region_mae_255": 0.207,
+        "matched": true,
+        "method": "decoded-source/output area-resample 180x320, subtitle masked"
+      }
+    },
+    {
+      "version": "B",
+      "start": 360,
+      "end": 450,
+      "frame": 405,
+      "asset_id": "STD-END",
+      "sku": "QS-S01",
+      "sku_evidence": "原创测试卡制作记录 S01-E，标准款收尾。",
+      "action": "收纳后的标准款商品收尾",
+      "source_frame": 45,
+      "source_roi": [
+        340,
+        700,
+        380,
+        370
+      ],
+      "source_image": "evidence/B-360-source.jpg",
+      "image": "evidence/B-360.jpg",
+      "crop": "evidence/B-360-roi.jpg",
+      "subtitle": "栖序 · 标准款折叠电脑支架",
+      "fact_id": "end",
+      "roi_rgb_mae": 0.28,
+      "crop_measurement": {
+        "frame": 405,
+        "roi": [
+          340,
+          700,
+          380,
+          370
+        ],
+        "caption_fraction": 0.0,
+        "caption_detected": false,
+        "evidence": "evidence/B-360-roi.jpg",
+        "method": "decoded-crop-caption-accent"
+      },
+      "declared_box_overlap": false,
+      "pixel_match": {
+        "output_frame": 405,
+        "source_frame": 45,
+        "reference_mae_255": 0.04,
+        "action_region_mae_255": 0.11,
+        "matched": true,
+        "method": "decoded-source/output area-resample 180x320, subtitle masked"
+      }
+    }
+  ],
+  "issues": [],
+  "scope": "规则模式；动作含义与型号依据来自已确认记录。独立比较成片与原片对应位置像素，语义由人最终复核。",
+  "at": "2026-12-02T09:55:03+00:00",
+  "cache": {
+    "hits": 7,
+    "misses": 1,
+    "segments": {
+      "A": [
+        {
+          "id": "open-A",
+          "fingerprint": "c99161502dd7961c2bebe56cffebd84bfaf87f901b0c4678c01844abb6f7a4d9",
+          "cached": true
+        },
+        {
+          "id": "fold",
+          "fingerprint": "3bce0a0d874747791adab38d7c26e8137680a9148df936ce51ed01bc94e50f49",
+          "cached": false
+        },
+        {
+          "id": "bag",
+          "fingerprint": "999fce93669b691933a537ed5c73384bd3ceb94945ae66d9539435846f6193e1",
+          "cached": true
+        },
+        {
+          "id": "end",
+          "fingerprint": "a766758a3ef4214a7aaeff2ba4935090040aa2d785134b8769f1b82deed0116d",
+          "cached": true
+        }
+      ],
+      "B": [
+        {
+          "id": "open-B",
+          "fingerprint": "fac8140b28943d5a9cf838b8bdaaf40c8308331c11087779f03c0a7d37a9ad95",
+          "cached": true
+        },
+        {
+          "id": "fold",
+          "fingerprint": "3bce0a0d874747791adab38d7c26e8137680a9148df936ce51ed01bc94e50f49",
+          "cached": true
+        },
+        {
+          "id": "bag",
+          "fingerprint": "999fce93669b691933a537ed5c73384bd3ceb94945ae66d9539435846f6193e1",
+          "cached": true
+        },
+        {
+          "id": "end",
+          "fingerprint": "a766758a3ef4214a7aaeff2ba4935090040aa2d785134b8769f1b82deed0116d",
+          "cached": true
+        }
+      ]
+    }
+  }
+}

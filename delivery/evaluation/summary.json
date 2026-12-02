@@ -1,0 +1,28 @@
+{
+  "single": {
+    "runs": 1,
+    "runs_with_render": 1,
+    "first_submissions": 2,
+    "rated_submissions": 0,
+    "first_pass_count": null,
+    "editor_minutes_total": null,
+    "wrong_sku_clip_count_first_render": 0,
+    "unsupported_claim_count_first_render": 0,
+    "model_cost_usd": 0,
+    "model_calls": 0,
+    "elapsed_seconds_total": 12.64
+  },
+  "three": {
+    "runs": 1,
+    "runs_with_render": 1,
+    "first_submissions": 2,
+    "rated_submissions": 0,
+    "first_pass_count": null,
+    "editor_minutes_total": null,
+    "wrong_sku_clip_count_first_render": 0,
+    "unsupported_claim_count_first_render": 0,
+    "model_cost_usd": 0,
+    "model_calls": 0,
+    "elapsed_seconds_total": 13.45
+  }
+}

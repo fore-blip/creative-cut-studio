@@ -1,0 +1,58 @@
+{
+  "scope": "原创测试卡 / 规则模式 / 临时工作区",
+  "checks": [
+    "排除错型号特写与验证授权裁切",
+    "故障 MP4 真实 ROI 检出与单字幕同步修复",
+    "450 帧与共用主体、解码 PCM 核验",
+    "同一请求重试无重复镜头或修订",
+    "锁定收尾跨修订保留",
+    "两份过期提案：独立轨重对齐、同轨冲突拒绝",
+    "商品卡更新只重剪受影响字幕",
+    "人工确认后可导出、素材撤回后所有引用版重审",
+    "失去标准款镜头时生成具体补拍要求"
+  ],
+  "reviewed_revision": 2,
+  "changed_subtitle": "sub-fold",
+  "media_metrics": {
+    "passed": true,
+    "streams": {
+      "A": {
+        "width": 1080,
+        "height": 1920,
+        "frames": 450,
+        "fps": 30.0,
+        "duration": 15.0,
+        "audio": true
+      },
+      "B": {
+        "width": 1080,
+        "height": 1920,
+        "frames": 450,
+        "fps": 30.0,
+        "duration": 15.0,
+        "audio": true
+      },
+      "body": {
+        "width": 1080,
+        "height": 1920,
+        "frames": 360,
+        "fps": 30.0,
+        "duration": 12.0,
+        "audio": false
+      }
+    },
+    "format_ok": true,
+    "duration_ok": true,
+    "body_frames": 360,
+    "body_identical": true,
+    "changed_opening_frames": 90,
+    "first_different_body_frame": null,
+    "body_framehash_manifest_sha256": "cac17490e242a4487c21acfdbb9e76d1cfe28da4da81bc0f9109f54bc0ebf126",
+    "audio_identical": true,
+    "decoded_pcm_sha256": {
+      "A": "d7f3e30ef14b72e32ff88ab017af0cd2ae4bca84b091c3e262cbdbbd3143bd38",
+      "B": "d7f3e30ef14b72e32ff88ab017af0cd2ae4bca84b091c3e262cbdbbd3143bd38"
+    }
+  },
+  "passed": true
+}

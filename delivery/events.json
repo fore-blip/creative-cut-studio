@@ -1,0 +1,383 @@
+[
+  {
+    "id": 1,
+    "at": "2026-12-02T09:54:37+00:00",
+    "role": "material",
+    "request": "索引原片、动作、型号及授权依据",
+    "result": {
+      "records": 4,
+      "source": "人工镜头描述与原创测试卡制作记录"
+    },
+    "revision": null,
+    "tools": [
+      "read_source_records",
+      "sample_source_frames"
+    ]
+  },
+  {
+    "id": 2,
+    "at": "2026-12-02T09:54:37+00:00",
+    "role": "director",
+    "request": "根据受众和活动简报提出分镜初稿",
+    "result": {
+      "storyboard": [
+        "桌面全景 / 折叠特写",
+        "折起",
+        "收进包",
+        "商品收尾"
+      ],
+      "questions": [
+        "索取折合特写的型号、时间码、裁切授权和最低像素。"
+      ]
+    },
+    "revision": null,
+    "tools": [
+      "read_brief",
+      "request_candidates",
+      "propose_timeline"
+    ]
+  },
+  {
+    "id": 3,
+    "at": "2026-12-02T09:54:37+00:00",
+    "role": "director",
+    "request": "初稿索取两种开场和共用主体",
+    "result": {
+      "unverified_macro_candidates": [
+        {
+          "asset_id": "PRO-MACRO",
+          "sku": "QS-P01",
+          "source_in": 0,
+          "source_out": 90
+        }
+      ],
+      "status": "待验证素材"
+    },
+    "revision": 0
+  },
+  {
+    "id": 4,
+    "at": "2026-12-02T09:54:37+00:00",
+    "role": "material",
+    "request": "校验 SKU、授权、时间码及像素",
+    "result": {
+      "excluded": [
+        {
+          "asset_id": "PRO-MACRO",
+          "reason": "型号冲突或无型号凭据：活动 QS-S01，素材 QS-P01。原创测试卡制作记录 P01-M，登记为 Pro 款 QS-P01；不可代替标准款。",
+          "sku_evidence": "原创测试卡制作记录 P01-M，登记为 Pro 款 QS-P01；不可代替标准款。"
+        }
+      ],
+      "candidates": {
+        "open-wide": [
+          {
+            "asset_id": "STD-WIDE",
+            "source_in": 30,
+            "source_out": 120,
+            "crop": null,
+            "evidence": "从桌面收起支架，标准款转轴折合全程可见",
+            "source_roi": [
+              685,
+              1370,
+              220,
+              210
+            ],
+            "shot_kind": "open-wide",
+            "sku_evidence": "原创测试卡制作记录 S01-W，记录对应标准款 QS-S01。",
+            "rights_evidence": "本项目原创程序动画；作者授权本地剪辑、裁切、分发，见项目授权。"
+          }
+        ],
+        "open-macro": [
+          {
+            "asset_id": "STD-WIDE",
+            "source_in": 30,
+            "source_out": 120,
+            "crop": [
+              270,
+              480,
+              1080,
+              1920
+            ],
+            "evidence": "从桌面收起支架，标准款转轴折合全程可见",
+            "source_roi": [
+              685,
+              1370,
+              220,
+              210
+            ],
+            "shot_kind": "open-wide",
+            "sku_evidence": "原创测试卡制作记录 S01-W，记录对应标准款 QS-S01。",
+            "rights_evidence": "本项目原创程序动画；作者授权本地剪辑、裁切、分发，见项目授权。"
+          }
+        ],
+        "fold": [
+          {
+            "asset_id": "STD-WIDE",
+            "source_in": 120,
+            "source_out": 240,
+            "crop": null,
+            "evidence": "标准款沿转轴折合",
+            "source_roi": [
+              645,
+              1395,
+              330,
+              225
+            ],
+            "shot_kind": "fold",
+            "sku_evidence": "原创测试卡制作记录 S01-W，记录对应标准款 QS-S01。",
+            "rights_evidence": "本项目原创程序动画；作者授权本地剪辑、裁切、分发，见项目授权。"
+          }
+        ],
+        "bag": [
+          {
+            "asset_id": "STD-BAG",
+            "source_in": 0,
+            "source_out": 150,
+            "crop": null,
+            "evidence": "折好的支架放入通勤包",
+            "source_roi": [
+              370,
+              650,
+              330,
+              440
+            ],
+            "shot_kind": "bag",
+            "sku_evidence": "原创测试卡制作记录 S01-B，标准款收纳动作。",
+            "rights_evidence": "本项目原创程序动画；作者授权本地剪辑与分发。"
+          }
+        ],
+        "end": [
+          {
+            "asset_id": "STD-END",
+            "source_in": 0,
+            "source_out": 90,
+            "crop": null,
+            "evidence": "收纳后的标准款商品收尾",
+            "source_roi": [
+              340,
+              700,
+              380,
+              370
+            ],
+            "shot_kind": "end",
+            "sku_evidence": "原创测试卡制作记录 S01-E，标准款收尾。",
+            "rights_evidence": "本项目原创程序动画；作者授权本地剪辑与分发。"
+          }
+        ]
+      }
+    },
+    "revision": 0
+  },
+  {
+    "id": 5,
+    "at": "2026-12-02T09:54:37+00:00",
+    "role": "director",
+    "request": "标准款全景里有没有足够清晰的同一动作，可以裁出特写？",
+    "result": {
+      "required": [
+        "同一型号",
+        "动作完整可见",
+        "至少 1080×1920",
+        "明确裁切授权"
+      ]
+    },
+    "revision": 0
+  },
+  {
+    "id": 6,
+    "at": "2026-12-02T09:54:37+00:00",
+    "role": "material",
+    "request": "返回原片裁切与动作证据",
+    "result": {
+      "candidates": [
+        {
+          "asset_id": "STD-WIDE",
+          "source_in": 30,
+          "source_out": 120,
+          "crop": [
+            270,
+            480,
+            1080,
+            1920
+          ],
+          "evidence": "从桌面收起支架，标准款转轴折合全程可见",
+          "source_roi": [
+            685,
+            1370,
+            220,
+            210
+          ],
+          "shot_kind": "open-wide",
+          "sku_evidence": "原创测试卡制作记录 S01-W，记录对应标准款 QS-S01。",
+          "rights_evidence": "本项目原创程序动画；作者授权本地剪辑、裁切、分发，见项目授权。"
+        }
+      ],
+      "missing": []
+    },
+    "revision": 0
+  },
+  {
+    "id": 7,
+    "at": "2026-12-02T09:54:49+00:00",
+    "role": "reviewer",
+    "request": "打开成片、独立动作裁切并检查规则与来源",
+    "result": {
+      "passed": false,
+      "issues": [
+        {
+          "id": "subtitle_occlusion-A-90",
+          "code": "subtitle_occlusion",
+          "message": "字幕遮住转轴",
+          "version": "A",
+          "versions": [
+            "A"
+          ],
+          "start": 90,
+          "end": 210,
+          "evidence": "成片第 150 帧，动作区域 [430, 930, 220, 150]；字幕框 [225, 925, 630, 145]。独立裁切中字幕标记占 4.00%。",
+          "fix": "仅移动此段共享字幕，保留画面与音轨。",
+          "owner": "director",
+          "image": "runs/workspace/s-ae298708a1e4/r001/evidence/A-90-roi.jpg"
+        },
+        {
+          "id": "subtitle_occlusion-B-90",
+          "code": "subtitle_occlusion",
+          "message": "字幕遮住转轴",
+          "version": "B",
+          "versions": [
+            "B"
+          ],
+          "start": 90,
+          "end": 210,
+          "evidence": "成片第 150 帧，动作区域 [430, 930, 220, 150]；字幕框 [225, 925, 630, 145]。独立裁切中字幕标记占 4.00%。",
+          "fix": "仅移动此段共享字幕，保留画面与音轨。",
+          "owner": "director",
+          "image": "runs/workspace/s-ae298708a1e4/r001/evidence/B-90-roi.jpg"
+        }
+      ],
+      "metrics": {
+        "passed": true,
+        "streams": {
+          "A": {
+            "width": 1080,
+            "height": 1920,
+            "frames": 450,
+            "fps": 30.0,
+            "duration": 15.0,
+            "audio": true
+          },
+          "B": {
+            "width": 1080,
+            "height": 1920,
+            "frames": 450,
+            "fps": 30.0,
+            "duration": 15.0,
+            "audio": true
+          },
+          "body": {
+            "width": 1080,
+            "height": 1920,
+            "frames": 360,
+            "fps": 30.0,
+            "duration": 12.0,
+            "audio": false
+          }
+        },
+        "format_ok": true,
+        "duration_ok": true,
+        "body_frames": 360,
+        "body_identical": true,
+        "changed_opening_frames": 90,
+        "first_different_body_frame": null,
+        "body_framehash_manifest_sha256": "c56178f32bb42819c92e88c5f57db46b7e1e6e049fc677880079b1395713d02b",
+        "audio_identical": true,
+        "decoded_pcm_sha256": {
+          "A": "d7f3e30ef14b72e32ff88ab017af0cd2ae4bca84b091c3e262cbdbbd3143bd38",
+          "B": "d7f3e30ef14b72e32ff88ab017af0cd2ae4bca84b091c3e262cbdbbd3143bd38"
+        }
+      },
+      "scope": "规则模式；动作含义与型号依据来自已确认记录。独立比较成片与原片对应位置像素，语义由人最终复核。",
+      "report": "runs/workspace/s-ae298708a1e4/r001/review.json"
+    },
+    "revision": 1,
+    "tools": [
+      "read_render_metrics",
+      "sample_render",
+      "inspect_action_crop",
+      "request_repair"
+    ]
+  },
+  {
+    "id": 8,
+    "at": "2026-12-02T09:54:49+00:00",
+    "role": "director",
+    "request": "只移动遮挡动作的字幕，A/B 同步；重新渲染复核",
+    "result": {
+      "issue_ids": [
+        "subtitle_occlusion-A-90",
+        "subtitle_occlusion-B-90"
+      ]
+    },
+    "revision": 1
+  },
+  {
+    "id": 9,
+    "at": "2026-12-02T09:55:03+00:00",
+    "role": "reviewer",
+    "request": "打开成片、独立动作裁切并检查规则与来源",
+    "result": {
+      "passed": true,
+      "issues": [],
+      "metrics": {
+        "passed": true,
+        "streams": {
+          "A": {
+            "width": 1080,
+            "height": 1920,
+            "frames": 450,
+            "fps": 30.0,
+            "duration": 15.0,
+            "audio": true
+          },
+          "B": {
+            "width": 1080,
+            "height": 1920,
+            "frames": 450,
+            "fps": 30.0,
+            "duration": 15.0,
+            "audio": true
+          },
+          "body": {
+            "width": 1080,
+            "height": 1920,
+            "frames": 360,
+            "fps": 30.0,
+            "duration": 12.0,
+            "audio": false
+          }
+        },
+        "format_ok": true,
+        "duration_ok": true,
+        "body_frames": 360,
+        "body_identical": true,
+        "changed_opening_frames": 90,
+        "first_different_body_frame": null,
+        "body_framehash_manifest_sha256": "cac17490e242a4487c21acfdbb9e76d1cfe28da4da81bc0f9109f54bc0ebf126",
+        "audio_identical": true,
+        "decoded_pcm_sha256": {
+          "A": "d7f3e30ef14b72e32ff88ab017af0cd2ae4bca84b091c3e262cbdbbd3143bd38",
+          "B": "d7f3e30ef14b72e32ff88ab017af0cd2ae4bca84b091c3e262cbdbbd3143bd38"
+        }
+      },
+      "scope": "规则模式；动作含义与型号依据来自已确认记录。独立比较成片与原片对应位置像素，语义由人最终复核。",
+      "report": "runs/workspace/s-ae298708a1e4/r002/review.json"
+    },
+    "revision": 2,
+    "tools": [
+      "read_render_metrics",
+      "sample_render",
+      "inspect_action_crop",
+      "request_repair"
+    ]
+  }
+]

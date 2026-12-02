@@ -1,0 +1,282 @@
+{
+  "passed": true,
+  "scope": "本地传输层测试替身；真实原片抽帧、MP4 编码、复核、修订、SQLite 日志。模型回答、token 数和单价均为模拟值；实际模型 API 花费为零。未测视觉模型准确率、实拍盲审及人工修改耗时。",
+  "mode": "model",
+  "model": "deterministic-contract-fixture",
+  "cases": [
+    {
+      "architecture": "single",
+      "budget": 6,
+      "calls": [
+        {
+          "stage": "index",
+          "role": "material",
+          "prior_stages": [],
+          "jpeg_count": 15,
+          "tools": [
+            "read_source_records",
+            "sample_source_frames"
+          ]
+        },
+        {
+          "stage": "draft",
+          "role": "director",
+          "prior_stages": [
+            "index"
+          ],
+          "jpeg_count": 0,
+          "tools": [
+            "read_brief",
+            "request_candidates",
+            "propose_timeline"
+          ]
+        },
+        {
+          "stage": "select",
+          "role": "director",
+          "prior_stages": [
+            "index",
+            "draft"
+          ],
+          "jpeg_count": 0,
+          "tools": [
+            "read_brief",
+            "request_candidates",
+            "propose_timeline"
+          ]
+        },
+        {
+          "stage": "review",
+          "role": "reviewer",
+          "prior_stages": [
+            "index",
+            "draft",
+            "select"
+          ],
+          "jpeg_count": 32,
+          "tools": [
+            "read_render_metrics",
+            "sample_render",
+            "inspect_action_crop",
+            "request_repair"
+          ]
+        },
+        {
+          "stage": "repair",
+          "role": "director",
+          "prior_stages": [
+            "index",
+            "draft",
+            "select",
+            "review"
+          ],
+          "jpeg_count": 0,
+          "tools": [
+            "read_brief",
+            "request_candidates",
+            "propose_timeline"
+          ]
+        },
+        {
+          "stage": "review",
+          "role": "reviewer",
+          "prior_stages": [
+            "index",
+            "draft",
+            "select",
+            "review",
+            "repair"
+          ],
+          "jpeg_count": 32,
+          "tools": [
+            "read_render_metrics",
+            "sample_render",
+            "inspect_action_crop",
+            "request_repair"
+          ]
+        }
+      ],
+      "status": "awaiting_approval",
+      "completed_traces": 6,
+      "usage_using_simulated_prices": {
+        "calls": 6,
+        "input_tokens": 600,
+        "output_tokens": 120,
+        "cost_usd": 0.0008399999999999999,
+        "completed_calls": 6
+      },
+      "actual_renders": 4,
+      "body_frames_checked": 360,
+      "changed_opening_frames": 90,
+      "decoded_audio_identical": true,
+      "rework_rounds": 1,
+      "context_check": "passed",
+      "shared_start_barrier": false
+    },
+    {
+      "architecture": "three",
+      "budget": 6,
+      "calls": [
+        {
+          "stage": "draft",
+          "role": "director",
+          "prior_stages": [],
+          "jpeg_count": 0,
+          "tools": [
+            "read_brief",
+            "request_candidates",
+            "propose_timeline"
+          ]
+        },
+        {
+          "stage": "index",
+          "role": "material",
+          "prior_stages": [],
+          "jpeg_count": 15,
+          "tools": [
+            "read_source_records",
+            "sample_source_frames"
+          ]
+        },
+        {
+          "stage": "select",
+          "role": "director",
+          "prior_stages": [
+            "draft"
+          ],
+          "jpeg_count": 0,
+          "tools": [
+            "read_brief",
+            "request_candidates",
+            "propose_timeline"
+          ]
+        },
+        {
+          "stage": "review",
+          "role": "reviewer",
+          "prior_stages": [],
+          "jpeg_count": 32,
+          "tools": [
+            "read_render_metrics",
+            "sample_render",
+            "inspect_action_crop",
+            "request_repair"
+          ]
+        },
+        {
+          "stage": "repair",
+          "role": "director",
+          "prior_stages": [
+            "draft",
+            "select"
+          ],
+          "jpeg_count": 0,
+          "tools": [
+            "read_brief",
+            "request_candidates",
+            "propose_timeline"
+          ]
+        },
+        {
+          "stage": "review",
+          "role": "reviewer",
+          "prior_stages": [
+            "review"
+          ],
+          "jpeg_count": 32,
+          "tools": [
+            "read_render_metrics",
+            "sample_render",
+            "inspect_action_crop",
+            "request_repair"
+          ]
+        }
+      ],
+      "status": "awaiting_approval",
+      "completed_traces": 6,
+      "usage_using_simulated_prices": {
+        "calls": 6,
+        "input_tokens": 600,
+        "output_tokens": 120,
+        "cost_usd": 0.0008399999999999999,
+        "completed_calls": 6
+      },
+      "actual_renders": 4,
+      "body_frames_checked": 360,
+      "changed_opening_frames": 90,
+      "decoded_audio_identical": true,
+      "rework_rounds": 1,
+      "context_check": "passed",
+      "shared_start_barrier": true
+    }
+  ],
+  "failure_cases": [
+    {
+      "architecture": "single",
+      "budget": 2,
+      "calls": [
+        {
+          "stage": "index",
+          "role": "material",
+          "prior_stages": [],
+          "jpeg_count": 15,
+          "tools": [
+            "read_source_records",
+            "sample_source_frames"
+          ]
+        },
+        {
+          "stage": "draft",
+          "role": "director",
+          "prior_stages": [
+            "index"
+          ],
+          "jpeg_count": 0,
+          "tools": [
+            "read_brief",
+            "request_candidates",
+            "propose_timeline"
+          ]
+        }
+      ],
+      "status": "needs_editor",
+      "completed_traces": 2,
+      "usage_using_simulated_prices": {
+        "calls": 2,
+        "input_tokens": 200,
+        "output_tokens": 40,
+        "cost_usd": 0.00028,
+        "completed_calls": 2
+      },
+      "injected_failure": "call_cap",
+      "persisted_error": "模型调用预算已用完，交给剪辑师复核。"
+    },
+    {
+      "architecture": "single",
+      "budget": 6,
+      "calls": [
+        {
+          "stage": "index",
+          "role": "material",
+          "prior_stages": [],
+          "jpeg_count": 15,
+          "tools": [
+            "read_source_records",
+            "sample_source_frames"
+          ]
+        }
+      ],
+      "status": "needs_editor",
+      "completed_traces": 0,
+      "usage_using_simulated_prices": {
+        "calls": 1,
+        "input_tokens": null,
+        "output_tokens": null,
+        "cost_usd": null
+      },
+      "injected_failure": "transport",
+      "persisted_error": "视觉模型请求失败，请检查模型名、端点、密钥与联网权限：<urlopen error injected contract-test interruption>"
+    }
+  ],
+  "actual_external_api_calls": 0
+}

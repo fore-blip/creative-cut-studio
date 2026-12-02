@@ -1,0 +1,70 @@
+[
+  {
+    "case": 1,
+    "architecture": "three",
+    "manifest_sha256": "0697904850a7aa6e579e2eaec341741dbdf85d0829540bb35a84847b02e1bcf6",
+    "source_sha256": {
+      "assets/STD-WIDE.mp4": "7d97b3cf0f3d6b6a5da22da89c1f0104659731dfce8e889c05a986fd7615177d",
+      "assets/STD-BAG.mp4": "65b0992511bd28577fe978d4c79dfadccd6b14451c63c9b5c30b634a4a9aae4b",
+      "assets/STD-END.mp4": "db65e4d640e83601ddf394ded5a201ed108c274c291247e31dc4f9aefb02a679",
+      "assets/PRO-MACRO.mp4": "fa5164d3d98b86bc5c340e8d53a0b3c019e074f73c2647eea54d961ce0b3f9ac",
+      "assets/score.wav": "5f1baecb89205fa5edef96d07b1e087e3f99946a8b7c554952dbf40be55b4de5"
+    },
+    "mode": "rules",
+    "corpus": "test-cards",
+    "model": null,
+    "call_cap": 6,
+    "output_token_cap_per_call": 1000,
+    "elapsed_sec": 13.45,
+    "usage": {
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0
+    },
+    "error": null,
+    "status": "awaiting_approval",
+    "blind_ids": [
+      "8473db56e3e3",
+      "983e75bcf011"
+    ],
+    "audit": {
+      "wrong_sku_clip_ids": [],
+      "unsupported_fact_cue_ids": []
+    }
+  },
+  {
+    "case": 1,
+    "architecture": "single",
+    "manifest_sha256": "0697904850a7aa6e579e2eaec341741dbdf85d0829540bb35a84847b02e1bcf6",
+    "source_sha256": {
+      "assets/STD-WIDE.mp4": "7d97b3cf0f3d6b6a5da22da89c1f0104659731dfce8e889c05a986fd7615177d",
+      "assets/STD-BAG.mp4": "65b0992511bd28577fe978d4c79dfadccd6b14451c63c9b5c30b634a4a9aae4b",
+      "assets/STD-END.mp4": "db65e4d640e83601ddf394ded5a201ed108c274c291247e31dc4f9aefb02a679",
+      "assets/PRO-MACRO.mp4": "fa5164d3d98b86bc5c340e8d53a0b3c019e074f73c2647eea54d961ce0b3f9ac",
+      "assets/score.wav": "5f1baecb89205fa5edef96d07b1e087e3f99946a8b7c554952dbf40be55b4de5"
+    },
+    "mode": "rules",
+    "corpus": "test-cards",
+    "model": null,
+    "call_cap": 6,
+    "output_token_cap_per_call": 1000,
+    "elapsed_sec": 12.64,
+    "usage": {
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0
+    },
+    "error": null,
+    "status": "awaiting_approval",
+    "blind_ids": [
+      "9dd74508840e",
+      "650032e9d445"
+    ],
+    "audit": {
+      "wrong_sku_clip_ids": [],
+      "unsupported_fact_cue_ids": []
+    }
+  }
+]
