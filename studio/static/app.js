@@ -155,8 +155,23 @@ function rowsOf(value) {
     ? value
     : Object.entries(value || {}).map(([key, v]) => ({ key, value: v }));
 }
-function assetsFor(rev = revision()) {
-  return rev?.sources?.assets || rev?.pack?.assets || app.state?.assets || [];
+// Historical revision records can differ from today's material index after a replacement.
+const archivedSources = new Map();
+function assetsFor(rev) {
+  if (rev.sources?.assets) return rev.sources.assets;
+  const path = rev.files?.sources;
+  if (!path) return rev.pack?.assets || app.state?.assets || [];
+  if (!archivedSources.has(path)) {
+    archivedSources.set(path, []);
+    jsonFetch(media(path))
+      .then((snapshot) => {
+        archivedSources.set(path, snapshot.assets || []);
+        if (app.tab === "source" && revision()?.files?.sources === path)
+          refreshInspector();
+      })
+      .catch((error) => toast("历史来源读取失败：" + error.message));
+  }
+  return archivedSources.get(path);
 }
 function selectedClip() {
   const t = revision()?.timeline,
@@ -751,6 +766,28 @@ function sourceInspector(rev) {
   }
   const asset = assetsFor(rev).find((a) => a.id === c.asset_id) || {},
     locked = currentLocks().has(c.id);
+  const observation = rev.review?.observations?.find(
+    (row) => row.version === app.selection.variant && row.start === c.start,
+  );
+  const comparison = observation
+    ? '<div class="roi-pair">' +
+      [
+        [observation.source_image, "原片动作"],
+        [observation.crop, "成片独立裁切"],
+      ]
+        .map(
+          ([file, label]) =>
+            '<figure><img src="' +
+            e(media(file)) +
+            '" alt="' +
+            e(label) +
+            '"><figcaption>' +
+            e(label) +
+            "</figcaption></figure>",
+        )
+        .join("") +
+      "</div>"
+    : "";
   const proposal = !rev.files?.A;
   const sourcePreview =
     proposal && asset.file
@@ -764,6 +801,7 @@ function sourceInspector(rev) {
       : "";
   return (
     sourcePreview +
+    comparison +
     '<p class="source-id">' +
     e(c.asset_id) +
     '</p><h3 class="section-head">' +
@@ -778,6 +816,12 @@ function sourceInspector(rev) {
       ["成片时间码", timecode(c.start) + " — " + timecode(c.end)],
       ["SKU 依据", c.sku_evidence || asset.sku_evidence],
       ["使用授权", c.rights_evidence || asset.rights_evidence],
+      [
+        "有效期",
+        asset.valid_from && asset.valid_to
+          ? asset.valid_from + " — " + asset.valid_to
+          : "—",
+      ],
       ["裁切", c.crop ? c.crop.join(", ") + " px" : "全画幅"],
       ["锁定状态", locked ? "人工锁定" : "可编辑"],
     ]) +
@@ -1263,7 +1307,7 @@ function editDialog(kind) {
         'type="number" min="0" required',
       )
     : '<label>来源素材<select name="asset" class="control">' +
-      assetsFor()
+      (app.state.assets || [])
         .map(
           (a) =>
             '<option value="' +
